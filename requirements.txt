@@ -1,0 +1,5 @@
+aiogram
+python-dotenv
+pydantic
+pytest
+pytest-asyncio
